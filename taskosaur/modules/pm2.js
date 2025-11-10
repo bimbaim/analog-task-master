@@ -119,15 +119,15 @@ async function stopAllProcesses() {
 }
 
 /**
- * Start all Taskosaur services (backend, frontend, proxy)
+ * Start all bimbaim services (backend, frontend, proxy)
  */
 async function startAllServices(config, isDev = false) {
     try {
         await connectPm2();
         await deleteAllProcesses();
 
-        const backendScript = isDev ? 'node taskosaur.js be:npm run start:dev -- --preserveWatchOutput' : 'node taskosaur.js be:npm run start:prod';
-        const frontendScript = isDev ? 'node taskosaur.js fe:npm run dev -- --preserveWatchOutput' : 'node taskosaur.js fe:npm run start';
+        const backendScript = isDev ? 'node analog-task-master.js be:npm run start:dev -- --preserveWatchOutput' : 'node analog-task-master.js be:npm run start:prod';
+        const frontendScript = isDev ? 'node analog-task-master.js fe:npm run dev -- --preserveWatchOutput' : 'node analog-task-master.js fe:npm run start';
 
         const backendPromise = startPm2Process(
             'backend',

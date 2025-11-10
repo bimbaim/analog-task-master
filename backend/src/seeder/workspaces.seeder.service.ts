@@ -73,7 +73,7 @@ export class WorkspacesSeederService {
 
   private getWorkspacesDataForOrganization(organization: any) {
     // Different workspace configurations based on organization
-    if (organization.slug === 'taskosaur-inc') {
+    if (organization.slug === 'analog-task-master-inc') {
       return [
         {
           name: 'Development Team',

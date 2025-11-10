@@ -183,9 +183,9 @@ async function createSimpleEnvFile() {
         console.log('\n📊 Database Configuration:');
         const dbHost = await askQuestion(rl, 'Database Host', 'localhost');
         const dbPort = await askQuestion(rl, 'Database Port', '5432');
-        const dbUsername = await askQuestion(rl, 'Database Username', 'taskosaur');
-        const dbPassword = await askQuestion(rl, 'Database Password', 'taskosaur');
-        const dbName = await askQuestion(rl, 'Database Name', 'taskosaur');
+        const dbUsername = await askQuestion(rl, 'Database Username', 'analog-task-master');
+        const dbPassword = await askQuestion(rl, 'Database Password', 'analog-task-master');
+        const dbName = await askQuestion(rl, 'Database Name', 'analog-task-master');
         config.BE_DATABASE_URL = `"postgresql://${dbUsername}:${dbPassword}@${dbHost}:${dbPort}/${dbName}"`;
         
         // Authentication
@@ -200,7 +200,7 @@ async function createSimpleEnvFile() {
         // Email Configuration
         console.log('\n🔴 Email Configuration:');
         config.BE_ENCRYPTION_KEY = await askQuestion(rl, 'Email Encryption Key', '851244b23bd99bc32b28ab104da1a6ae4e338a872bd9e98a4ba89097796152b1405355162a1cf568e14689ba51dd55377d36041c5f63bb4bfecf7e1199d37cb0');
-        config.BE_EMAIL_DOMAIN = await askQuestion(rl, 'Email Domain', 'taskosaur.com');
+        config.BE_EMAIL_DOMAIN = await askQuestion(rl, 'Email Domain', 'analog-task-master.com');
 
         // Redis Configuration
         console.log('\n🔴 Redis Configuration:');

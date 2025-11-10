@@ -2,44 +2,44 @@ const { spawn } = require('child_process');
 const path = require('path');
 
 /**
- * Run npm install using taskosaur commands
+ * Run npm install using analog-task-master commands
  */
 async function runTaskosaurNpmInstall(service) {
     return new Promise((resolve, reject) => {
         console.log(`📦 Installing dependencies for ${service}...`);
-        const taskosaur = spawn('node', ['taskosaur.js', `${service}:npm`, 'install'], { 
+        const analog-task-master = spawn('node', ['analog-task-master.js', `${service}:npm`, 'install'], { 
             cwd: process.cwd(),
             stdio: 'inherit'
         });
         
-        taskosaur.on('close', (code) => {
+        analog-task-master.on('close', (code) => {
             if (code === 0) {
                 console.log(`✅ Dependencies installed for ${service}`);
                 resolve();
             } else {
-                reject(new Error(`taskosaur ${service}:npm install failed with code ${code}`));
+                reject(new Error(`analog-task-master ${service}:npm install failed with code ${code}`));
             }
         });
     });
 }
 
 /**
- * Run npm build using taskosaur commands
+ * Run npm build using analog-task-master commands
  */
 async function runTaskosaurNpmBuild(service) {
     return new Promise((resolve, reject) => {
         console.log(`🔨 Building ${service}...`);
-        const taskosaur = spawn('node', ['taskosaur.js', `${service}:npm`, 'run', 'build'], { 
+        const analog-task-master = spawn('node', ['analog-task-master.js', `${service}:npm`, 'run', 'build'], { 
             cwd: process.cwd(),
             stdio: 'inherit'
         });
         
-        taskosaur.on('close', (code) => {
+        analog-task-master.on('close', (code) => {
             if (code === 0) {
                 console.log(`✅ Build completed for ${service}`);
                 resolve();
             } else {
-                reject(new Error(`taskosaur ${service}:npm run build failed with code ${code}`));
+                reject(new Error(`analog-task-master ${service}:npm run build failed with code ${code}`));
             }
         });
     });
@@ -79,12 +79,12 @@ async function buildProjects() {
 async function runMigrations() {
     return new Promise((resolve, reject) => {
         console.log('🗃️  Running database migrations...');
-        const taskosaur = spawn('node', ['taskosaur.js', 'be:npm', 'run', 'prisma:migrate:dev'], { 
+        const analog-task-master = spawn('node', ['analog-task-master.js', 'be:npm', 'run', 'prisma:migrate:dev'], { 
             cwd: process.cwd(),
             stdio: 'inherit'
         });
         
-        taskosaur.on('close', (code) => {
+        analog-task-master.on('close', (code) => {
             if (code === 0) {
                 console.log('✅ Database migrations completed');
                 resolve();
@@ -101,12 +101,12 @@ async function runMigrations() {
 async function runSeed() {
     return new Promise((resolve, reject) => {
         console.log('🌱 Seeding database...');
-        const taskosaur = spawn('node', ['taskosaur.js', 'be:npm', 'run', 'seed:core', 'seed'], { 
+        const analog-task-master = spawn('node', ['analog-task-master.js', 'be:npm', 'run', 'seed:core', 'seed'], { 
             cwd: process.cwd(),
             stdio: 'inherit'
         });
         
-        taskosaur.on('close', (code) => {
+        analog-task-master.on('close', (code) => {
             if (code === 0) {
                 console.log('✅ Database seeding completed');
                 resolve();

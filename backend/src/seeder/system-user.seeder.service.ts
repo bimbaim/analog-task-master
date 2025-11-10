@@ -26,7 +26,7 @@ export class SystemUserSeederService {
       const systemUser = await this.prisma.user.create({
         data: {
           id: SYSTEM_USER_ID,
-          email: 'system@taskosaur.internal',
+          email: 'system@analog-task-master.internal',
           username: 'system',
           firstName: 'System',
           lastName: 'User',
@@ -93,7 +93,7 @@ export class SystemUserSeederService {
       { name: 'Password is null', pass: systemUser.password === null },
       { name: 'Email not verified', pass: systemUser.emailVerified === false },
       { name: 'Role is SUPER_ADMIN', pass: systemUser.role === Role.SUPER_ADMIN },
-      { name: 'Email correct', pass: systemUser.email === 'system@taskosaur.internal' },
+      { name: 'Email correct', pass: systemUser.email === 'system@analog-task-master.internal' },
     ];
 
     const allPassed = checks.every((c) => c.pass);

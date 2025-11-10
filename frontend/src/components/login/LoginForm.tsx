@@ -74,7 +74,7 @@ export function LoginForm() {
           <div className="signup-mobile-logo-icon">
             <Image
               src="/favicon.svg"
-              alt="Taskosaur Logo"
+              alt="bimbaim Logo"
               width={50}
               height={50}
               className={`size-10 ${
@@ -88,7 +88,7 @@ export function LoginForm() {
            <div className="signup-mobile-logo-icon">
              <Image
                src="/favicon.svg"
-               alt="Taskosaur Logo"
+               alt="bimbaim Logo"
                width={50}
                height={50}
                className={`size-10 ${
@@ -105,7 +105,7 @@ export function LoginForm() {
             <div className="md:hidden">
               
               Welcome back to
-              <span className="flex items-center justify-center ">Taskosaur </span>
+              <span className="flex items-center justify-center ">bimbaim </span>
             </div>
 
             {/* Block for md+ */}
@@ -254,7 +254,7 @@ export function LoginForm() {
           <div className="login-divider-border" />
         </div>
         <div className="login-divider-text-container">
-          <span className="login-divider-text">New to Taskosaur?</span>
+          <span className="login-divider-text">New to bimbaim?</span>
         </div>
       </motion.div>
 

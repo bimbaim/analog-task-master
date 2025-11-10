@@ -51,7 +51,7 @@ async function bootstrap() {
   // Check if Unix socket should be used
   const useUnixSocket = process.env.UNIX_SOCKET === '1' || !!process.env.UNIX_SOCKET_PATH;
   const unixSocketPath =
-    process.env.UNIX_SOCKET_PATH || join(__dirname, '..', 'tmp', 'taskosaur-backend.sock');
+    process.env.UNIX_SOCKET_PATH || join(__dirname, '..', 'tmp', 'analog-task-master-backend.sock');
 
   // Get port and host from config
   const port = appConfig.port;
@@ -102,7 +102,7 @@ async function bootstrap() {
       'JWT-auth',
     )
     .addServer(`http://${host}:${port}`, 'Development server')
-    .addServer('https://api.taskosaur.com', 'Production server')
+    .addServer('https://api.analog-task-master.com', 'Production server')
     .build();
 
   const document = SwaggerModule.createDocument(app, swaggerOptions);

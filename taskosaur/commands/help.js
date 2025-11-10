@@ -3,25 +3,25 @@
  */
 function help() {
     console.log(`
-🦕 Taskosaur - Project Management Tool
+🦕 bimbaim - Project Management Tool
 
 USAGE:
-  node taskosaur.js <command> [options]
+  node analog-task-master.js <command> [options]
 
 COMMANDS:
   setup     Install dependencies and build projects
-  run       Start all Taskosaur services (backend, frontend, proxy)
+  run       Start all bimbaim services (backend, frontend, proxy)
   help      Show this help message
 
 OPTIONS:
   --dev     Run in development mode (skips build step)
 
 EXAMPLES:
-  node taskosaur.js setup          # Install deps and build projects
-  node taskosaur.js setup --dev    # Install deps only (skip build)
-  node taskosaur.js run            # Start all services in production mode
-  node taskosaur.js run --dev      # Start all services in development mode
-  node taskosaur.js help           # Show this help
+  node analog-task-master.js setup          # Install deps and build projects
+  node analog-task-master.js setup --dev    # Install deps only (skip build)
+  node analog-task-master.js run            # Start all services in production mode
+  node analog-task-master.js run --dev      # Start all services in development mode
+  node analog-task-master.js help           # Show this help
 
 CONFIGURATION:
   Environment variables starting with GLOBAL_ will be processed and made 
@@ -33,7 +33,7 @@ SERVICES:
   • Frontend: Next.js web application  
   • Proxy: Fastify reverse proxy
 
-For more information, visit: https://github.com/your-org/taskosaur
+For more information, visit: https://github.com/your-org/analog-task-master
 `);
 }
 

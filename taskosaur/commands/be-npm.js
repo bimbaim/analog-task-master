@@ -10,8 +10,8 @@ async function beNpm(args) {
     
     if (npmArgs.length === 0) {
         console.error('❌ No npm command provided');
-        console.log('Usage: taskosaur be:npm <npm-command> [args...]');
-        console.log('Example: taskosaur be:npm run start:dev');
+        console.log('Usage: analog-task-master be:npm <npm-command> [args...]');
+        console.log('Example: analog-task-master be:npm run start:dev');
         process.exit(1);
     }
     

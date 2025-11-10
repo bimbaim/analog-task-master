@@ -15,7 +15,7 @@ const app = next({ dev })
 const handle = app.getRequestHandler()
 
 const useUnixSocket = process.env.UNIX_SOCKET === '1' || process.env.UNIX_SOCKET_PATH
-const socketPath = process.env.UNIX_SOCKET_PATH || join(__dirname, 'tmp', 'taskosaur-frontend.sock')
+const socketPath = process.env.UNIX_SOCKET_PATH || join(__dirname, 'tmp', 'analog-task-master-frontend.sock')
 
 app.prepare().then(() => {
   const server = createServer((req, res) => {

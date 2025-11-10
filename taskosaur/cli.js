@@ -50,7 +50,7 @@ async function cli() {
             
         default:
             console.error(`❌ Unknown command: ${command}`);
-            console.log('Run "node taskosaur.js help" for usage information.');
+            console.log('Run "node analog-task-master.js help" for usage information.');
             process.exit(1);
     }
 }

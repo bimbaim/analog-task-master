@@ -3,11 +3,11 @@ const { startAllServices, streamLogs, stopAllProcesses } = require('../modules/p
 const { getConfig } = require('../modules/config');
 
 /**
- * Run command - Start all Taskosaur services
+ * Run command - Start all bimbaim services
  */
 async function run(options = {}) {
     try {
-        console.log('🔧 Starting Taskosaur...\n');
+        console.log('🔧 Starting bimbaim...\n');
         
         const config = getConfig();
         const isDev = options.dev || false;
@@ -33,7 +33,7 @@ async function run(options = {}) {
         await streamLogs();
         
     } catch (error) {
-        console.error('❌ Failed to start Taskosaur:', error.message);
+        console.error('❌ Failed to start bimbaim:', error.message);
         process.exit(1);
     }
 }

@@ -1,6 +1,6 @@
-# Taskosaur API Documentation
+# bimbaim API Documentation
 
-This directory contains the Swagger documentation for the Taskosaur backend API.
+This directory contains the Swagger documentation for the bimbaim backend API.
 
 ## Files
 
@@ -14,7 +14,7 @@ This directory contains the Swagger documentation for the Taskosaur backend API.
 
 ## API Overview
 
-The Taskosaur API provides endpoints for:
+The bimbaim API provides endpoints for:
 
 - Authentication (login, signup, profile)
 - Workspaces (create, read, update, delete)

@@ -6,7 +6,7 @@ interface ChatMessage {
   content: string;
 }
 
-// MCP Server configuration for Taskosaur context
+// MCP Server configuration for bimbaim context
 export interface TaskosaurContext {
   currentWorkspace?: string;
   currentProject?: string;

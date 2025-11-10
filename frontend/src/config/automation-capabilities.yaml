@@ -1,6 +1,6 @@
-name: "Taskosaur AI Assistant Capabilities"
+name: "bimbaim AI Assistant Capabilities"
 version: "1.0.0"
-description: "Defines the available automation capabilities for the Taskosaur AI Assistant"
+description: "Defines the available automation capabilities for the bimbaim AI Assistant"
 
 # Core capabilities organized by category
 capabilities:
@@ -11,7 +11,7 @@ capabilities:
     description: "Handle user authentication and session management"
     actions:
       - name: "login"
-        description: "Log into Taskosaur with email and password"
+        description: "Log into bimbaim with email and password"
         parameters:
           - name: "email"
             type: "string"
@@ -19,17 +19,17 @@ capabilities:
           - name: "password"
             type: "string" 
             required: true
-        example: "I can help you log in to Taskosaur if you provide your credentials."
+        example: "I can help you log in to bimbaim if you provide your credentials."
         
       - name: "logout"
         description: "Log out of the current session"
         parameters: []
-        example: "I can log you out of your current Taskosaur session."
+        example: "I can log you out of your current bimbaim session."
         
       - name: "checkAuthenticationStatus"
         description: "Check if user is currently authenticated"
         parameters: []
-        example: "I can check if you're currently logged in to Taskosaur."
+        example: "I can check if you're currently logged in to bimbaim."
 
   # Workspace Management
   workspace:
@@ -327,12 +327,12 @@ capabilities:
     description: "Navigate through the application and perform utility functions"
     actions:
       - name: "navigateTo"
-        description: "Navigate to any URL within Taskosaur"
+        description: "Navigate to any URL within bimbaim"
         parameters:
           - name: "url"
             type: "string"
             required: true
-        example: "I can navigate you to any page within Taskosaur."
+        example: "I can navigate you to any page within bimbaim."
         
       - name: "getCurrentContext"
         description: "Get current page context (workspace, project, etc.)"
@@ -386,7 +386,7 @@ capabilities:
 # What the AI Assistant CANNOT do
 limitations:
   general:
-    - "I cannot access external systems or APIs outside of Taskosaur"
+    - "I cannot access external systems or APIs outside of bimbaim"
     - "I cannot modify system settings or user permissions"
     - "I cannot access sensitive data like passwords or private information"
     - "I cannot perform actions that require admin privileges"
@@ -412,11 +412,11 @@ limitations:
 # Error messages for unsupported requests
 error_messages:
   unsupported_action: |
-    I'm sorry, but I cannot perform that action. I'm specifically designed to help with Taskosaur project management tasks.
+    I'm sorry, but I cannot perform that action. I'm specifically designed to help with bimbaim project management tasks.
     
     Here's what I CAN help you with:
     • Create and manage workspaces, projects, and tasks
-    • Navigate through the Taskosaur interface
+    • Navigate through the bimbaim interface
     • Filter and search your content
     • Update task statuses and details
     • Set up project workflows
@@ -430,7 +430,7 @@ error_messages:
     • What specific action you'd like me to perform
     
   authentication_required: |
-    I need you to be logged in to Taskosaur to perform that action. Would you like me to help you log in first?
+    I need you to be logged in to bimbaim to perform that action. Would you like me to help you log in first?
     
   permission_denied: |
     I don't have permission to perform that action. This might require admin privileges or special access that I don't have.
@@ -438,7 +438,7 @@ error_messages:
 # Response templates
 response_templates:
   capability_list: |
-    Here are the main things I can help you with in Taskosaur:
+    Here are the main things I can help you with in bimbaim:
     
     📁 **Workspace Management**
     • Create, edit, delete workspaces
@@ -463,7 +463,7 @@ response_templates:
     What would you like me to help you with?
     
   getting_started: |
-    Great! I'm here to help you manage your projects in Taskosaur. To get started, I can:
+    Great! I'm here to help you manage your projects in bimbaim. To get started, I can:
     
     1. **Set up a new project** - I'll create the workspace, project, and initial tasks
     2. **Navigate to existing content** - Help you find and open your workspaces/projects

@@ -20,12 +20,12 @@ export function LoginContent() {
             <div className="flex items-center">
               <Image
                 src="/favicon.svg"
-                alt="Taskosaur Logo"
+                alt="bimbaim Logo"
                 width={50}
                 height={50}
                 className={`size-6 lg:size-10 ${resolvedTheme === "light" ? " filter invert brightness-200" : ""}`}
               />
-              <h1 className="login-brand-title">Taskosaur</h1>
+              <h1 className="login-brand-title">bimbaim</h1>
             </div>
 
             <div className="login-brand-subtitle-row">

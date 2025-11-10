@@ -11,7 +11,7 @@ We release patches for security vulnerabilities in the following versions:
 
 ## Reporting a Vulnerability
 
-The Taskosaur team takes security bugs seriously. We appreciate your efforts to responsibly disclose your findings, and will make every effort to acknowledge your contributions.
+The bimbaim team takes security bugs seriously. We appreciate your efforts to responsibly disclose your findings, and will make every effort to acknowledge your contributions.
 
 ### How to Report a Security Vulnerability
 
@@ -20,7 +20,7 @@ The Taskosaur team takes security bugs seriously. We appreciate your efforts to 
 Instead, please report them using one of the following methods:
 
 #### 1. Email (Preferred)
-Send an email to: **security@taskosaur.com**
+Send an email to: **security@analog-task-master.com**
 
 Include the following information:
 - Type of issue (e.g., buffer overflow, SQL injection, cross-site scripting, etc.)
@@ -33,7 +33,7 @@ Include the following information:
 
 #### 2. GitHub Security Advisories
 You can also report vulnerabilities through GitHub's private vulnerability reporting:
-1. Go to the [Security tab](https://github.com/Taskosaur/taskosaur/security) of this repository
+1. Go to the [Security tab](https://github.com/bimbaim/analog-task-master/security) of this repository
 2. Click "Report a vulnerability"
 3. Fill out the security advisory form
 
@@ -98,7 +98,7 @@ After you submit a vulnerability report, here's what happens:
 - Implement rate limiting on API endpoints
 - Validate file uploads and restrict file types
 
-## Security Measures in Taskosaur
+## Security Measures in bimbaim
 
 ### Authentication & Authorization
 - JWT-based authentication with refresh tokens
@@ -122,7 +122,7 @@ After you submit a vulnerability report, here's what happens:
 
 ### Subscribing to Security Updates
 - Watch this repository for security advisories
-- Subscribe to our security mailing list: security-updates@taskosaur.com
+- Subscribe to our security mailing list: security-updates@analog-task-master.com
 - Follow our GitHub releases for security patches
 
 ### Applying Security Updates
@@ -159,8 +159,8 @@ After you submit a vulnerability report, here's what happens:
 ## Security Questions
 
 If you have questions about security but don't want to report a vulnerability:
-- Email: security-questions@taskosaur.com
-- Create a discussion in the [Security category](https://github.com/Taskosaur/taskosaur/discussions/categories/security)
+- Email: security-questions@analog-task-master.com
+- Create a discussion in the [Security category](https://github.com/bimbaim/analog-task-master/discussions/categories/security)
 
 ## Hall of Fame
 
@@ -178,4 +178,4 @@ We maintain a list of security researchers who have responsibly disclosed vulner
 
 ---
 
-Thank you for helping keep Taskosaur and our users safe!
+Thank you for helping keep bimbaim and our users safe!

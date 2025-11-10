@@ -1,14 +1,14 @@
-# Taskosaur
+# bimbaim
 
 ### Open Source Project Management with AI Mode
 
-### 📹 Watch Taskosaur in Action
+### 📹 Watch bimbaim in Action
 
-[![Taskosaur Demo - AI Turns Simple Requests Into Complete Projects](https://img.youtube.com/vi/sv2lsteRKac/maxresdefault.jpg)](https://youtu.be/sv2lsteRKac)
+[![bimbaim Demo - AI Turns Simple Requests Into Complete Projects](https://img.youtube.com/vi/sv2lsteRKac/maxresdefault.jpg)](https://youtu.be/sv2lsteRKac)
 
-*Click to watch: See how AI Mode works in Taskosaur*
+*Click to watch: See how AI Mode works in bimbaim*
 
-Taskosaur is an open source project management platform with AI Mode integration. The AI assistant handles project management tasks through natural conversation, from creating tasks to managing workflows.
+bimbaim is an open source project management platform with AI Mode integration. The AI assistant handles project management tasks through natural conversation, from creating tasks to managing workflows.
 
 <!-- Badges will be added here -->
 
@@ -20,7 +20,7 @@ Taskosaur is an open source project management platform with AI Mode integration
 ![Redis](https://img.shields.io/badge/redis-%3E%3D6-red.svg)
 ![AI](https://img.shields.io/badge/AI-Powered-purple.svg)
 
-Taskosaur combines traditional project management features with AI Mode, allowing you to manage projects through natural conversation. Instead of navigating menus and forms, you can create tasks, assign work, and manage workflows by simply describing what you need.
+bimbaim combines traditional project management features with AI Mode, allowing you to manage projects through natural conversation. Instead of navigating menus and forms, you can create tasks, assign work, and manage workflows by simply describing what you need.
 
 ## Key Features
 
@@ -77,7 +77,7 @@ Taskosaur combines traditional project management features with AI Mode, allowin
 
 ### How AI Mode Works
 
-Taskosaur's AI Mode performs actions directly instead of just providing suggestions:
+bimbaim's AI Mode performs actions directly instead of just providing suggestions:
 
 - **Direct Browser Automation** - AI navigates your interface and clicks buttons
 - **Complex Workflow Execution** - Multi-step operations handled seamlessly
@@ -194,8 +194,8 @@ _Taskosaur is actively under development. The following features represent our p
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/Taskosaur/taskosaur.git
-   cd taskosaur
+   git clone https://github.com/bimbaim/analog-task-master.git
+   cd analog-task-master
    ```
 
 2. **Environment Setup**
@@ -239,7 +239,7 @@ _Taskosaur is actively under development. The following features represent our p
    # BE_HOST=127.0.0.1  # Use when BE_UNIX_SOCKET=0
    # BE_PORT=9102       # Use when BE_UNIX_SOCKET=0
 
-   BE_DATABASE_URL="postgresql://your-db-username:your-db-password@localhost:5432/taskosaur"
+   BE_DATABASE_URL="postgresql://your-db-username:your-db-password@localhost:5432/analog-task-master"
 
    # Authentication
    BE_JWT_SECRET="your-jwt-secret-key-change-this"
@@ -257,7 +257,7 @@ _Taskosaur is actively under development. The following features represent our p
    BE_SMTP_PORT=587
    BE_SMTP_USER=your-email@gmail.com
    BE_SMTP_PASS=your-app-password
-   BE_SMTP_FROM=noreply@taskosaur.com
+   BE_SMTP_FROM=noreply@analog-task-master.com
 
    # Frontend URL (for email links)
    BE_FRONTEND_URL=http://127.0.0.1:9123
@@ -400,7 +400,7 @@ git commit -m "fix: urgent hotfix" --no-verify
 ## Project Structure
 
 ```
-taskosaur/
+analog-task-master/
 ├── backend/                 # NestJS Backend
 │   ├── src/
 │   │   ├── modules/        # Feature modules
@@ -430,8 +430,8 @@ taskosaur/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Taskosaur/taskosaur.git
-cd taskosaur
+git clone https://github.com/bimbaim/analog-task-master.git
+cd analog-task-master
 
 # Build and run with Docker Compose
 docker-compose -f docker-compose.prod.yml up -d
@@ -478,7 +478,7 @@ APP_PORT=9123
 NODE_ENV=production
 
 # Backend Configuration
-BE_DATABASE_URL="postgresql://username:password@your-db-host:5432/taskosaur"
+BE_DATABASE_URL="postgresql://username:password@your-db-host:5432/analog-task-master"
 BE_JWT_SECRET="your-secure-production-jwt-secret"
 BE_REDIS_HOST="your-redis-host"
 BE_CORS_ORIGIN="https://your-domain.com"
@@ -507,11 +507,11 @@ The API documentation is automatically generated using Swagger and is available 
 
 ### AI & Features Questions
 
-**Q: How does Taskosaur's AI Mode work?**
+**Q: How does bimbaim's AI Mode work?**
 A: AI Mode uses browser automation to perform actions directly - navigating interfaces, filling forms, creating tasks, updating statuses, and executing workflows. It combines natural language understanding with automation to manage projects conversationally.
 
 **Q: What makes this different from other AI project management tools?**
-A: While many tools offer AI chat for suggestions, Taskosaur's AI executes tasks and manages workflows directly through natural conversation.
+A: While many tools offer AI chat for suggestions, bimbaim's AI executes tasks and manages workflows directly through natural conversation.
 
 **Q: How do I enable AI Mode?**
 A: Go to Organization Settings → AI Assistant Settings, toggle "Enable AI Chat" to ON, and add your LLM API key from any compatible provider (OpenRouter, OpenAI, Anthropic, or local AI). The AI chat panel (sparkles icon) will appear, ready to manage your projects conversationally.
@@ -520,29 +520,29 @@ A: Go to Organization Settings → AI Assistant Settings, toggle "Enable AI Chat
 A: Set up project hierarchies, automate task assignments, bulk update items, create workflows, generate reports, analyze team performance, and migrate data between projects - all through natural language commands.
 
 **Q: Does the AI require internet connection?**
-A: Taskosaur supports both cloud AI providers (OpenRouter, OpenAI, Anthropic) and local AI models (Ollama, etc.). For complete privacy, run open-source models locally. The AI Mode automation works entirely within your browser.
+A: bimbaim supports both cloud AI providers (OpenRouter, OpenAI, Anthropic) and local AI models (Ollama, etc.). For complete privacy, run open-source models locally. The AI Mode automation works entirely within your browser.
 
 **Q: Is my data secure with AI Mode?**
-A: Yes. All AI interactions happen within your self-hosted Taskosaur instance. Your project data, conversations, and API keys remain private. The AI only accesses what you share through the chat interface.
+A: Yes. All AI interactions happen within your self-hosted bimbaim instance. Your project data, conversations, and API keys remain private. The AI only accesses what you share through the chat interface.
 
 ### General Questions
 
-**Q: Is Taskosaur free to use?**
-A: Yes! Taskosaur is available under the Business Source License and free for non-production use and internal production use within organizations.
+**Q: Is bimbaim free to use?**
+A: Yes! bimbaim is available under the Business Source License and free for non-production use and internal production use within organizations.
 
-**Q: Can I use Taskosaur for commercial projects?**
-A: Yes, you can use Taskosaur for production purposes as long as you don't offer it to third parties as a competitive hosting service or embedded product. Internal use within your organization is permitted. After 4 years, it becomes MPL 2.0 licensed.
+**Q: Can I use bimbaim for commercial projects?**
+A: Yes, you can use bimbaim for production purposes as long as you don't offer it to third parties as a competitive hosting service or embedded product. Internal use within your organization is permitted. After 4 years, it becomes MPL 2.0 licensed.
 
-**Q: How does Taskosaur compare to Jira/Monday.com/Asana?**
-A: Taskosaur provides core project management functionality with the addition of AI Mode for conversational task management. You get self-hosting capability, full source code access, and data ownership without subscription fees. AI Mode handles project setup and coordination through natural language instead of manual navigation.
+**Q: How does bimbaim compare to Jira/Monday.com/Asana?**
+A: bimbaim provides core project management functionality with the addition of AI Mode for conversational task management. You get self-hosting capability, full source code access, and data ownership without subscription fees. AI Mode handles project setup and coordination through natural language instead of manual navigation.
 
 ### Technical Questions
 
 **Q: What databases are supported?**
 A: Currently PostgreSQL 13+. We plan to add MySQL support in future releases.
 
-**Q: Can I deploy Taskosaur on my own servers?**
-A: Yes! Taskosaur is designed for self-hosting with Docker or manual deployment on any server.
+**Q: Can I deploy bimbaim on my own servers?**
+A: Yes! bimbaim is designed for self-hosting with Docker or manual deployment on any server.
 
 **Q: Is there a mobile app?**
 A: A mobile app is planned for Phase 2 (Q3 2025). The web app is mobile-responsive in the meantime.
@@ -566,7 +566,7 @@ A: Custom fields are being implemented and will be available through the admin i
 **Q: What hosting providers work best?**
 A: We recommend Railway, Render, or DigitalOcean for backend, and Vercel or Netlify for frontend.
 
-**Q: How many users can Taskosaur support?**
+**Q: How many users can bimbaim support?**
 A: This depends on your server resources. The architecture is designed to handle hundreds of concurrent users with proper scaling.
 
 **Q: Is there enterprise support available?**
@@ -603,11 +603,11 @@ This project is licensed under the Business Source License - see the [LICENSE](L
 
 ## Support
 
-- Email: support@taskosaur.com
+- Email: support@analog-task-master.com
 - Discord: [Join our community](https://discord.gg/zNFHCcux)
-- Issues: [GitHub Issues](https://github.com/Taskosaur/taskosaur/issues)
-- Discussions: [GitHub Discussions](https://github.com/Taskosaur/taskosaur/discussions)
+- Issues: [GitHub Issues](https://github.com/bimbaim/analog-task-master/issues)
+- Discussions: [GitHub Discussions](https://github.com/bimbaim/analog-task-master/discussions)
 
 ---
 
-Built with love by the Taskosaur team
+Built with love by the bimbaim team

@@ -5,7 +5,7 @@ const { createSimpleEnvFile } = require('../modules/env');
  */
 async function setup(options = {}) {
     try {
-        console.log('🔧 Setting up Taskosaur environment...\n');
+        console.log('🔧 Setting up bimbaim environment...\n');
         
         // Create environment file
         await createSimpleEnvFile();
@@ -15,8 +15,8 @@ async function setup(options = {}) {
         console.log('  • Install dependencies: npm run be:install && npm run fe:install');
         console.log('  • Run database migrations: npm run db:migrate');
         console.log('  • Seed the database: npm run db:seed');
-        console.log('  • Run "node taskosaur.js run" to start all services');
-        console.log('  • Run "node taskosaur.js run --dev" for development mode');
+        console.log('  • Run "node analog-task-master.js run" to start all services');
+        console.log('  • Run "node analog-task-master.js run --dev" for development mode');
         
     } catch (error) {
         console.error('❌ Setup failed:', error.message);

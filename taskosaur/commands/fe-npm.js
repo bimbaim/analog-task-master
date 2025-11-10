@@ -10,8 +10,8 @@ async function feNpm(args) {
     
     if (npmArgs.length === 0) {
         console.error('❌ No npm command provided');
-        console.log('Usage: taskosaur fe:npm <npm-command> [args...]');
-        console.log('Example: taskosaur fe:npm run dev');
+        console.log('Usage: analog-task-master fe:npm <npm-command> [args...]');
+        console.log('Example: analog-task-master fe:npm run dev');
         process.exit(1);
     }
     

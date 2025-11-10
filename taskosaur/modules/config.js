@@ -23,13 +23,13 @@ function getConfig() {
         BE_HOST = '127.0.0.1',
         BE_PORT = '9101',
         BE_UNIX_SOCKET = '1',
-        BE_UNIX_SOCKET_PATH = path.join(process.cwd(), 'backend', 'tmp', 'taskosaur-backend.sock'),
+        BE_UNIX_SOCKET_PATH = path.join(process.cwd(), 'backend', 'tmp', 'analog-task-master-backend.sock'),
         
         // Frontend configuration (with FE_ prefix)
         FE_HOST = '127.0.0.1',
         FE_PORT = '9102',
         FE_UNIX_SOCKET = '1',
-        FE_UNIX_SOCKET_PATH = path.join(process.cwd(), 'frontend', 'tmp', 'taskosaur-frontend.sock'),
+        FE_UNIX_SOCKET_PATH = path.join(process.cwd(), 'frontend', 'tmp', 'analog-task-master-frontend.sock'),
         
         // Backend-specific environment variables (with BE_ prefix)
         BE_DATABASE_URL,

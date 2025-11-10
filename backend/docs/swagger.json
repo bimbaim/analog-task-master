@@ -1,11 +1,11 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Taskosaur API",
-    "description": "API for Taskosaur - Task Management Application",
+    "title": "bimbaim API",
+    "description": "API for bimbaim - Task Management Application",
     "version": "1.0.0",
     "contact": {
-      "email": "info@taskosaur.com"
+      "email": "info@analog-task-master.com"
     }
   },
   "servers": [

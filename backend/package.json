@@ -1,10 +1,10 @@
 {
-  "name": "taskosaur-backend",
+  "name": "analog-task-master-backend",
   "version": "0.1.0",
   "description": "",
-  "author": "Taskosaur Team",
+  "author": "bimbaim Team",
   "private": true,
-  "license": "SEE LICENSE IN https://github.com/Taskosaur/Taskosaur/blob/main/LICENSE.md",
+  "license": "SEE LICENSE IN https://github.com/bimbaim/bimbaim/blob/main/LICENSE.md",
   "scripts": {
     "build": "nest build",
     "build:dist": "node build.js --outDir=../dist",

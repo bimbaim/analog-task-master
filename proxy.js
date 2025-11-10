@@ -13,8 +13,8 @@ const {
     FE_PORT = '9102',
     FE_UNIX_SOCKET = '0',
     BE_UNIX_SOCKET = '0',
-    FE_UNIX_SOCKET_PATH = path.join(__dirname, 'frontend', 'tmp', 'taskosaur-frontend.sock'),
-    BE_UNIX_SOCKET_PATH = path.join(__dirname, 'backend', 'tmp', 'taskosaur-backend.sock'),
+    FE_UNIX_SOCKET_PATH = path.join(__dirname, 'frontend', 'tmp', 'analog-task-master-frontend.sock'),
+    BE_UNIX_SOCKET_PATH = path.join(__dirname, 'backend', 'tmp', 'analog-task-master-backend.sock'),
 } = process.env;
 
 const fastify = Fastify({ logger: true, trustProxy: true });

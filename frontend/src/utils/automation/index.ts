@@ -1,7 +1,7 @@
 /**
- * Taskosaur Browser Automation System
+ * bimbaim Browser Automation System
  *
- * This module provides comprehensive browser-based automation for the Taskosaur application.
+ * This module provides comprehensive browser-based automation for the bimbaim application.
  * It can be used for testing, browser console manipulation, and MCP system integration.
  */
 
@@ -18,7 +18,7 @@ import * as SprintAutomation from "./sprints";
 export type { AutomationResult } from "./helpers";
 
 /**
- * Main Taskosaur Automation class
+ * Main bimbaim Automation class
  */
 export class TaskosaurAutomation {
   // Helper functions
@@ -289,7 +289,7 @@ export class TaskosaurAutomation {
         throw new Error("Automation system requires browser environment");
       }
 
-      // Check if we're on a Taskosaur domain
+      // Check if we're on a bimbaim domain
       const hostname = window.location.hostname;
 
       // Perform initial checks
@@ -451,7 +451,7 @@ export const MCPIntegration = {
       functions: [
         {
           name: "login",
-          description: "Log into Taskosaur application",
+          description: "Log into bimbaim application",
           parameters: ["email", "password"],
           returns: "AutomationResult",
         },

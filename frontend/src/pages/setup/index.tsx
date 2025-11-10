@@ -111,7 +111,7 @@ export default function SetupPage() {
           </div>
           <CardTitle className="text-2xl font-bold">First-Time Setup</CardTitle>
           <CardDescription>
-            Welcome to Taskosaur! Let's create your super admin account to get started.
+            Welcome to bimbaim! Let's create your super admin account to get started.
           </CardDescription>
         </CardHeader>
 
@@ -216,7 +216,7 @@ export default function SetupPage() {
 
           <div className="mt-6 text-center">
             <p className="text-xs text-gray-500">
-              This will create the first administrative user for your Taskosaur instance.
+              This will create the first administrative user for your bimbaim instance.
             </p>
           </div>
         </CardContent>
